@@ -1,0 +1,89 @@
+.bg-container{
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.zQe2aqS3tOdbNFshDCmQrQHaEJ?pid=Api&P=0&h=180");
+    width: 100%;
+    height: 50vh;
+    background-size: cover;
+}
+
+
+.heading{
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: cursive;
+    text-align: center;
+}
+
+
+.products-heading{
+    color: red;
+    font-size: 40px;
+    text-align: center;
+    font-family: sans-serif;
+
+
+}
+
+.cards-container{
+    width:100%;
+    height:60vh;
+    background-color:brown;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+
+
+}
+
+.card{
+    width:250px;
+    height: 300px;
+    background-color:white;
+    display:flex;
+    flex-direction: column;
+    align-items:center ;
+    box-shadow: 0px 0px 8px 5px orangered;
+    border-radius: 10px;
+
+}
+
+
+.image{
+    width:100%;
+    height:50%;
+    margin-bottom: 5px;
+    
+
+}
+
+
+.title{
+    color:palevioletred;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: sans-serif;
+    margin-top: 0px;
+
+
+}
+
+.price{
+    color:palevioletred;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: sans-serif;
+    margin-top: 0px;
+
+
+}
+
+.btn{
+    background-color: orangered;
+    color: black;
+    width:150px;
+    height:35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
